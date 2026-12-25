@@ -1,0 +1,1 @@
+<footer>StockFarm · Test environment · No live settlements</footer></main><script src="<?=h(url('assets/js/main.js'))?>"></script></body></html>

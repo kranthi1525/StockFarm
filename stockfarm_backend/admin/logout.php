@@ -1,0 +1,1 @@
+<?php require __DIR__.'/includes/auth.php';try{checkPost();$s=$conn->prepare('UPDATE auth_tokens SET revoked_at=NOW() WHERE token_hash=?');$s->execute([hash('sha256',$_SESSION['token'])]);session_destroy();go('login.php');}catch(Throwable $e){http_response_code(400);echo h(fail($e));}
